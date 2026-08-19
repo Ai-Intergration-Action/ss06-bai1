@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: rikkeipay-assistant-suite
+  main:
+    banner-mode: console
+  ai:
+    openai:
+      base-url: https://openrouter.ai/api/v1
+      api-key: ${OPENROUTER_API_KEY:sk-or-v1-demo-key-for-rikkeipay-assistant}
+      chat:
+        options:
+          model: google/gemini-2.5-flash
+          temperature: 0.1
+
+logging:
+  level:
+    root: INFO
+    com.rikkeisoft.rikkeipay: DEBUG
+    org.springframework.ai: INFO
